@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="@android:color/white">
+
+    <!-- First EditText with Underline -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_marginBottom="16dp">
+
+        <EditText
+            android:id="@+id/editText1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Text_input"
+            android:inputType="text"
+            android:background="@android:color/transparent"
+            android:paddingBottom="8dp"
+            android:textSize="20sp"
+            android:autofillHints="name" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="4dp"
+            android:background="@android:color/black" />
+    </LinearLayout>
+
+    <!-- Second EditText with Underline -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_marginBottom="24dp">
+
+        <EditText
+            android:id="@+id/editText2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Text_input"
+            android:inputType="text"
+            android:background="@android:color/transparent"
+            android:paddingBottom="8dp"
+            android:textSize="20sp"
+            android:autofillHints="email" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="4dp"
+            android:background="@android:color/black" />
+    </LinearLayout>
+
+    <!-- Submit Button -->
+    <Button
+        android:id="@+id/btnSubmit"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="submit"
+        android:textSize="20sp"
+        android:textColor="@android:color/white"
+        android:background="@drawable/rounded_red_button"
+        android:layout_marginBottom="24dp" />
+
+    <!-- ListView -->
+    <ListView
+        android:id="@+id/listView"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:divider="@android:color/transparent"
+        android:dividerHeight="8dp"
+        android:layout_marginBottom="16dp" />
+
+    <!-- VIEW Button -->
+    <Button
+        android:id="@+id/btnView"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="VIEW"
+        android:textSize="20sp"
+        android:textColor="@android:color/white"
+        android:background="@drawable/rounded_red_button" />
+
+</LinearLayout>
